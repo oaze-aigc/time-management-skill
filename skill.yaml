@@ -1,0 +1,15 @@
+name: time_management
+version: 0.1.0
+description: 帮你管理时间：任务盘点、四象限/优先级排序、时间块排程、拖延拆解、每日复盘。计划服务于生活，不搞自律羞辱。触发词「帮我管理时间」。
+author: oaze-aigc
+license: MIT
+language: zh-CN
+triggers:
+  - 帮我管理时间
+tags:
+  - time-management
+  - productivity
+  - planning
+  - chinese
+  - agent-skill
+  - claude-skill
